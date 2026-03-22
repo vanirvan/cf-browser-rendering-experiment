@@ -1,3 +1,4 @@
+import { InputCard } from '#/components/features/landing-page/input-card'
 import { createFileRoute } from '@tanstack/react-router'
 
 export const Route = createFileRoute('/')({
@@ -5,5 +6,11 @@ export const Route = createFileRoute('/')({
 })
 
 function RouteComponent() {
-  return <div>Hello "/"!</div>
+  return (
+    <main className="w-full min-w-svw h-full min-h-svh flex items-center justify-center">
+      <div className="mx-auto w-full max-w-2xl">
+        <InputCard />
+      </div>
+    </main>
+  )
 }
